@@ -33,7 +33,7 @@ sistemaproyecto/
 ├── LICENSE                          <-- Licencia MIT escolar
 ├── README.md                        <-- Portada e información del proyecto
 ├── docs/
-│   ├── InformeEEST1_LPR2026_ACT05_G03_v1.0.0.pdf
+│   ├── InformeEEST1_LPR2026_ACT05_Fricker_v1.0.0.pdf
 │   └── manuales/
 │       ├── manual_programador_v1.0.0.pdf
 │       └── manual_programador_v1.0.0.md
@@ -122,7 +122,7 @@ El historial de desarrollo está ramificado de la siguiente manera:
 
 ## Documentación
 
-- Informe APA 7: [`docs/InformeEEST1_LPR2026_ACT05_G03_v1.0.0.pdf`](docs/InformeEEST1_LPR2026_ACT05_G03_v1.0.0.pdf)
+- Informe APA 7: [`docs/InformeEEST1_LPR2026_ACT05_Fricker_v1.0.0.pdf`](docs/InformeEEST1_LPR2026_ACT05_Fricker_v1.0.0.pdf)
 - Manual del programador (PDF): [`docs/manuales/manual_programador_v1.0.0.pdf`](docs/manuales/manual_programador_v1.0.0.pdf)
 - Manual del programador (Markdown): [`docs/manuales/manual_programador_v1.0.0.md`](docs/manuales/manual_programador_v1.0.0.md)
 
