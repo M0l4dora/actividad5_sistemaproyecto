@@ -1,0 +1,32 @@
+# ============================================================
+# .gitignore - Repositorio sistemaproyecto
+# Actividad 5: Structs y Punteros - LPR 5° 3°
+# ============================================================
+
+# --- Entornos de desarrollo y editores ---
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*.swo
+
+# --- Artefactos de compilación ---
+*.o
+*.obj
+*.a
+*.lib
+*.out
+*.exe
+
+# Excepción: se versiona el ejecutable de evidencia de la actividad
+!src/sistemaproyecto.exe
+
+# --- Sistema operativo ---
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- Archivos temporales ---
+*.tmp
+*.log
+~$*
