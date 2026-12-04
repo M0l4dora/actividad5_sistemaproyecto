@@ -3,7 +3,7 @@
 **Proyecto:** sistemaproyecto — Actividad 5  
 **Materia:** Laboratorio de Programación (LPR) — 5.º 3.º A-B  
 **Institución:** E.E.S.T. N.º 1 «Eduardo Ader» — Vicente López  
-**Autor:** M0l4dora  
+**Autor:** Julian Fricker  
 **Ciclo lectivo:** 2026
 
 ---
@@ -51,7 +51,7 @@ struct EntidadProyecto {
 ### 2.2 Declaración e inicialización
 
 ```cpp
-EntidadProyecto miEntidad = {0, "Vacio - M0l4dora", 0.0f};
+EntidadProyecto miEntidad = {0, "Vacio - Julian Fricker", 0.0f};
 ```
 
 La inicialización de seguridad asigna valores válidos desde el comienzo, evitando
@@ -146,7 +146,7 @@ completa ingresada por el usuario.
    Materia: Laboratorio de Programación (LPR) — 5°
    Archivo: src/main.cpp
    Actividad 5: Modelado de datos con Structs y Punteros
-   Alumno: M0l4dora
+   Alumno: Julian Fricker
    ====================================================================
 */
 
@@ -167,10 +167,10 @@ void cargarDatos(EntidadProyecto* ptr);
 
 int main() {
     // Inicialización de seguridad en la memoria Stack
-    EntidadProyecto miEntidad = {0, "Vacio - M0l4dora", 0.0f};
+    EntidadProyecto miEntidad = {0, "Vacio - Julian Fricker", 0.0f};
 
     cout << "=====================================================" << endl;
-    cout << "  MODELADO STRUCT - ESTUDIANTE: M0l4dora" << endl;
+    cout << "  MODELADO STRUCT - ESTUDIANTE: Julian Fricker" << endl;
     cout << "=====================================================" << endl;
 
     // Invocación enviando la dirección física de memoria con '&'
@@ -222,7 +222,7 @@ g++ -std=c++17 -Wall -Wextra src/main.cpp -o src/sistemaproyecto.exe
 
 ```text
 =====================================================
-  MODELADO STRUCT - ESTUDIANTE: M0l4dora
+  MODELADO STRUCT - ESTUDIANTE: Julian Fricker
 =====================================================
 
 --- INGRESO DE DATOS MEDIANTE OPERADOR FLECHA ---
@@ -234,7 +234,7 @@ g++ -std=c++17 -Wall -Wextra src/main.cpp -o src/sistemaproyecto.exe
 ID Registrado:     5
 Nombre Registrado: Sensor DHT11 - Modulo de temperatura
 Metrica Guardada:  23.75
-Direccion RAM Hexadecimal: 0x7e771ffb30
+Direccion RAM Hexadecimal: 0xa05fdff840
 =====================================================
 ```
 
