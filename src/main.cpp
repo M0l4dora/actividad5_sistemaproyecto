@@ -3,7 +3,7 @@
    Materia: Laboratorio de Programación (LPR) — 5°
    Archivo: src/main.cpp
    Actividad 5: Modelado de datos con Structs y Punteros
-   Alumno: M0l4dora
+   Alumno: Julian Fricker
    ====================================================================
 */
 
@@ -24,10 +24,10 @@ void cargarDatos(EntidadProyecto* ptr);
 
 int main() {
     // Inicialización de seguridad en la memoria Stack
-    EntidadProyecto miEntidad = {0, "Vacio - M0l4dora", 0.0f};
+    EntidadProyecto miEntidad = {0, "Vacio - Julian Fricker", 0.0f};
 
     cout << "=====================================================" << endl;
-    cout << "  MODELADO STRUCT - ESTUDIANTE: M0l4dora" << endl;
+    cout << "  MODELADO STRUCT - ESTUDIANTE: Julian Fricker" << endl;
     cout << "=====================================================" << endl;
 
     // Invocación enviando la dirección física de memoria con '&'

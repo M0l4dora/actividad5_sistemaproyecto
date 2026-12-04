@@ -9,7 +9,7 @@
 
 ## Integrante
 
-- **M0l4dora**
+- **Julian Fricker**
 
 ## Descripción del modelo
 
