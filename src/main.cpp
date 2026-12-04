@@ -8,6 +8,7 @@
 */
 
 #include <iostream>
+#include <limits>
 #include <cstring>
 
 using namespace std;
@@ -39,6 +40,12 @@ int main() {
     cout << "Metrica Guardada:  " << miEntidad.metrica << endl;
     cout << "Direccion RAM Hexadecimal: " << &miEntidad << endl;
     cout << "=====================================================" << endl;
+
+    // Pausa final: evita que la consola se cierre automáticamente
+    // al ejecutar el .exe con doble clic en Windows.
+    cout << "\nPresione Enter para finalizar...";
+    cin.ignore(numeric_limits<streamsize>::max(), '\n');
+    cin.get();
 
     return 0; // Código 0: Finalización exitosa
 }

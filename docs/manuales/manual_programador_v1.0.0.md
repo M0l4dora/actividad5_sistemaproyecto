@@ -151,6 +151,7 @@ completa ingresada por el usuario.
 */
 
 #include <iostream>
+#include <limits>
 #include <cstring>
 
 using namespace std;
@@ -182,6 +183,12 @@ int main() {
     cout << "Metrica Guardada:  " << miEntidad.metrica << endl;
     cout << "Direccion RAM Hexadecimal: " << &miEntidad << endl;
     cout << "=====================================================" << endl;
+
+    // Pausa final: evita que la consola se cierre automáticamente
+    // al ejecutar el .exe con doble clic en Windows.
+    cout << "\nPresione Enter para finalizar...";
+    cin.ignore(numeric_limits<streamsize>::max(), '\n');
+    cin.get();
 
     return 0; // Código 0: Finalización exitosa
 }
@@ -234,12 +241,18 @@ g++ -std=c++17 -Wall -Wextra src/main.cpp -o src/sistemaproyecto.exe
 ID Registrado:     5
 Nombre Registrado: Sensor DHT11 - Modulo de temperatura
 Metrica Guardada:  23.75
-Direccion RAM Hexadecimal: 0xa05fdff840
+Direccion RAM Hexadecimal: 0xfb8ffffe30
 =====================================================
+
+Presione Enter para finalizar...
 ```
 
 La dirección hexadecimal puede variar entre ejecuciones, ya que el sistema
 operativo decide en qué zona de la memoria RAM se aloja el struct.
+
+La pausa final con `cin.get()` mantiene abierta la ventana de la consola hasta
+que el usuario presione Enter. De este modo, al ejecutar el `.exe` con doble
+clic, los resultados no desaparecen de la pantalla.
 
 ---
 

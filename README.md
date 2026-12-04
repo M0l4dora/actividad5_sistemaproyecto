@@ -95,7 +95,9 @@ g++ -std=c++17 -Wall -Wextra src/main.cpp -o src/sistemaproyecto.exe
 ```
 
 El ejecutable ya compilado se incluye en `src/sistemaproyecto.exe` como
-evidencia de la compilación.
+evidencia de la compilación. El programa incluye una pausa final
+(`Presione Enter para finalizar...`) para que la consola no se cierre
+automáticamente al ejecutar el `.exe` con doble clic.
 
 ## Capturas de ejecución
 
